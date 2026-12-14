@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @justchakriii
-- 👀 I’m interested in Data Analytics/ Data Science Projects
-- 🌱 I’m currently learning DS
+- 👀 I’m interested in Product Management , Automating repetitive tasks & Optimizing process
+- 🌱 I’m currently learning GTM
 - 📫 How to reach me ...LinkedIn:https://www.linkedin.com/in/chakradharreddy7/
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I hate Coding
